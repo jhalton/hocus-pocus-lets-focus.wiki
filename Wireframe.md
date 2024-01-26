@@ -1,0 +1,4 @@
+![image](https://github.com/jhalton/hocus-pocus-lets-focus/assets/114708167/a7745eb5-d916-4b02-86bb-22cab18ebaf8)
+
+## Pomodoro Style Timer
+An image of an hourglass. Would love to see some kind of animation. Above is a timer showing which part of the process your are currently in, the numbers tick down toward 0. Below the hourglass is a progress bar showing how the chosen time is broken down. In the above image, could be considered 25-5-25-5. Would be cool to see the bars toggle from translucent to opaque once that portion of the study block has started. You have the options to create a new timer as well as hiding the timer, for people who tend to watch the time. Could also have a hide progress bar option?
